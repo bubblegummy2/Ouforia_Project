@@ -1,0 +1,9 @@
+# Folder Database (JANGAN DI UPLOAD - Isinya besar & sensitif)
+mysql_data/
+
+# File Zip backup
+*.zip
+
+# File System
+.DS_Store
+Thumbs.db
